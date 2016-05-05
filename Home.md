@@ -1,15 +1,15 @@
 Welcome to the action-school !  
 爱行校（Action School）是一个在线学校。通过wiki的模式，构建一个从入门到大神的开放的教学资料列表。  
-
+新手
 我是新手，可以先从创客空间最常见的技能学起：
 
-[[arduino]]   
+[arduino]   
 
-[[电子焊接]]   
+[电子焊接]   
 
-[[3d printing]] [[3d 建模]]  
+[3d printing] [3d 建模]  
 
-[[激光切割]] [[二维绘图]]  
+[激光切割] [二维绘图]  
 
 
 
