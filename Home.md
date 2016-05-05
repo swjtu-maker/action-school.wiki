@@ -3,11 +3,11 @@ Welcome to the action-school !
 ##新手入门
 我是新手，可以先从创客空间最常见的技能学起：
 
-[arduino](arduino)
-[电子焊接](电子焊接)
-[3d printing](3d-printing)  
-[3d 建模](3d-design)  
-[激光切割](laser-cutting)   
+[arduino](arduino)  
+[电子焊接](电子焊接)  
+[3d printing](3d-printing)    
+[3d 建模](3d-design)    
+[激光切割](laser-cutting)     
 [二维绘图](2d-design)    
 
 ##中级选手
