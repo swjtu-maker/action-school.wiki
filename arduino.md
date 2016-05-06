@@ -11,6 +11,7 @@ Arduino入门套件课程系列 作者是Arduino创始人团队之一的板叔
 #install
 `第零讲`
 [**工欲善其事，必先利其器，先把软件装了，才能进行后面的装逼活动**](https://www.zybuluo.com/lingdantiancai/note/369221）
+[**工欲善其事，必先利其器，先把软件装了，才能进行后面的装逼活动**](https://www.zybuluo.com/lingdantiancai/note/369221)
 ***
 #Blink
 `第一讲`
