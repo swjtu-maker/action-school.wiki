@@ -10,4 +10,4 @@ Arduino入门套件课程系列 作者是Arduino创始人团队之一的板叔
 ***
 #Blink
 `第一讲`
-**闪亮起你的小灯泡**
+[**闪亮起你的小灯泡**](https://www.zybuluo.com/lingdantiancai/note/368109)
