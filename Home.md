@@ -9,6 +9,11 @@ Welcome to the action-school !
 [激光切割](laser-cutting)  ，3D打印太慢，那么来学习激光切割吧，这个可是速度快，精度高，创客必备神器排行榜排名第二。       
 [二维绘图](2d-design) ，那激光切割机怎么用？首先得会画二维图吧。   
 
+Q：那我会使用这些技能就表示我是创客吗？  
+A：爱分享，爱show。让更多人用创意解决真正社会问题，让自己和朋友都觉得很NB，这才是一个有情怀的创客。
+
+Q：哪里可以与更多的创客产生交流，看到创客们都在做什么呢？
+A：推荐![http://www.instructables.com/static/img/header/header-logo.png](http://www.instructables.com)  
 ##中级选手
 我有一些经验，可以看：
 http://swjtu-maker.github.io/codes2things/
