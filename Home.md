@@ -18,7 +18,10 @@ A：推荐[instructables](http://www.instructables.com) ,[hackaday](https://hack
 我有一些经验，可以看：
 http://swjtu-maker.github.io/codes2things/
 
-
+##高级选手
+熟悉了以上技能的Maker可以看查看下面：
+[树莓派](树莓派)  ，……
+[爱迪生](爱迪生)  ，……
 
 在线下，交大创客空间目前可以提供在线资源的线下辅导和讨论交流。也欢迎更多的创客空间、工坊加入本项目计划。  
 
