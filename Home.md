@@ -14,6 +14,9 @@ A：爱分享，爱show。让更多人用创意解决真正社会问题，让自
 
 Q：哪里可以与更多的创客产生交流，看到创客们都在做什么呢？  
 A：推荐[instructables](http://www.instructables.com) ,[hackaday](https://hackaday.io)   
+其实网页也并没有大家想象的那么难，这里有一个给github上搭建免费网站的一个[详细教程](http://swjtu-maker.github.io/codes2things/course/2016/files/github_pages_howto.pdf)
+强烈推荐大家来看看，来创建自己的网站吧！！：）
+
 ##中级选手
 我有一些经验，可以看：
 http://swjtu-maker.github.io/codes2things/
