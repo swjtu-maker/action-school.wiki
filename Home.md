@@ -8,7 +8,7 @@ Welcome to the action-school !
 [3d 建模](3d-design) ，要用3D打印，那么得先回3D的建模啊。  
 [激光切割](laser-cutting)  ，3D打印太慢，那么来学习激光切割吧，这个可是速度快，精度高，创客必备神器排行榜排名第二。       
 [二维绘图](2d-design) ，那激光切割机怎么用？首先得会画二维图吧。   
-[网页制作]（网页制作）   其实网页也并没有大家想象的那么难，这里有一个给github上搭建免费网站的一个[详细教程](http://swjtu-maker.github.io/codes2things/course/2016/files/github_pages_howto.pdf)
+[网页制作](web_make）   其实网页也并没有大家想象的那么难，这里有一个给github上搭建免费网站的一个[详细教程](http://swjtu-maker.github.io/codes2things/course/2016/files/github_pages_howto.pdf)
 强烈推荐大家来看看，来创建自己的网站吧！！：）
 Q：那我会使用这些技能就表示我是创客吗？  
 A：爱分享，爱show。让更多人用创意解决真正社会问题，让自己和朋友都觉得很NB，这才是一个有情怀的创客。  
