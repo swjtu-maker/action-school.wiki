@@ -1,0 +1,2 @@
+Dale Dougherty: We are makers,https://www.ted.com/talks/dale_dougherty_we_are_makers/transcript?language=en#t-60000
+>  So makers are enthusiasts; they're amateurs; they're people who love doing what they do. They don't always even know why they're doing it.
