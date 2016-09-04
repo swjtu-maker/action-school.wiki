@@ -31,8 +31,10 @@ http://swjtu-maker.github.io/codes2things/
 [制作一个3D打印机](diyaprinter)，制作一台3D打印机.   
 
 ##专题
+###what is maker
+So makers are enthusiasts; they're amateurs; they're people who love doing what they do. They don't always even know why they're doing it.(Dale Dougherty: We are makers,https://www.ted.com/talks/dale_dougherty_we_are_makers/transcript?language=en#t-60000)   
 ###node.js  
-electron制作跨平台桌面应用程序 http://electron.atom.io/   
+electron制作跨平台桌面应用程序 http://electron.atom.io/      
 
 
 在线下，[交大创客空间](swjtumakerspace)目前可以提供在线资源的线下辅导和讨论交流。也欢迎更多的创客空间、工坊加入本项目计划。  
