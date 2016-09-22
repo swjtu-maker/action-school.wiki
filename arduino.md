@@ -21,4 +21,3 @@ Arduino入门套件课程系列 作者是Arduino创始人团队之一的板叔
 [**继续我们的灯泡之旅**](https://www.zybuluo.com/lingdantiancai/note/385478)
 
 
-Idina Menze和Caleb Hyles激情对唱LetItGo：<iframeheight=498width=510src="http://player.youku.com/embed/XNjcyMDU4Njg0" frameborder=0 allowfullscreen></iframe>
