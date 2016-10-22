@@ -23,4 +23,6 @@ Arduino入门套件课程系列 作者是Arduino创始人团队之一的板叔
 #夜校&&SWJTU-MAKERSAPCE 
 
 [**揭开arduino的面纱**](http://www.jianshu.com/p/14c6c1bb109f)
+`第四讲`
+#夜校&&SWJTU-MAKERSAPCE 
 [**arduino玩转串口**](http://www.jianshu.com/p/769fc1ab4e5c)
