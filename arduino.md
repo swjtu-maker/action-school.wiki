@@ -19,12 +19,19 @@ Arduino入门套件课程系列 作者是Arduino创始人团队之一的板叔
 #灯泡还是很有可玩性的
 [**继续我们的灯泡之旅**](https://www.zybuluo.com/lingdantiancai/note/385478)
 
-`第三讲`
+`第二讲`
 #夜校&&SWJTU-MAKERSAPCE 
 
 [**揭开arduino的面纱**](http://www.jianshu.com/p/14c6c1bb109f)
-`第四讲`
+`第三讲`
 #夜校&&SWJTU-MAKERSAPCE 
 
 
 [**arduino玩转串口**](http://www.jianshu.com/p/769fc1ab4e5c)
+
+
+`第四讲`
+#夜校&&SWJTU-MAKERSAPCE 
+
+
+[**arduino 红外线控制**](https://www.zybuluo.com/traitor/note/522685)
