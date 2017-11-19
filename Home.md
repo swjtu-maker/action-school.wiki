@@ -1,9 +1,10 @@
-Welcome to the action-school 和交大创客空间夜校 !  
-爱行校（Action School）是一个在线学校。通过wiki的模式，构建一个从入门到大神的开放的教学资料列表。
-交大创客空间夜校是Action School的一个线下项目，在线下开设的交流和学习的课程。   
-##夜校   
+Welcome to the action-school，这个项目的资料包含交大创客夜校为主的各种在线文档。  
+最早，爱行校（Action School）是一个在线学校。通过wiki的模式，构建一个从入门到大神的开放的教学资料列表。
+交大创客空间夜校是Action School的一个线下项目，在线下开设的交流和学习的课程。  
+## 交大创客空间 
+## 夜校   
 规划中的夜校将至少有电子焊接、3D打印、激光切割、Arduino和缝纫这些内容。[夜校课程表在这里](夜校课程表)。
-##新手入门
+## 新手入门
 我是新手，可以先从创客空间最常见的技能学起：  
 [arduino](arduino)  ，最流行的开源控制器平台，可以搭建一个机器人、玩具等的心脏，源自艺术学院，简单易学。      
 [电子焊接](电子焊接)  ，焊接电路板，是最基本的手工技能之一，玩转电子制作必备技能。  
@@ -20,23 +21,23 @@ Q：哪里可以与更多的创客产生交流，看到创客们都在做什么�
 A：推荐[instructables](http://www.instructables.com) ,[hackaday](https://hackaday.io)   
 
 
-##中级选手
+## 中级选手
 我有一些经验，可以看：
 http://swjtu-maker.github.io/codes2things/
 
-##高级选手
+## 高级选手
 熟悉了以上技能的Maker可以看查看下面： 
 [树莓派](树莓派)  ，最流行的开源控制器平台，可以搭建一个机器人、玩具等的心脏，源自艺术学院，简单易学。      
 [爱迪生](爱迪生)  ，焊接电路板，是最基本的手工技能之一，玩转电子制作必备技能。  
 [制作一个3D打印机](diyaprinter)，制作一台3D打印机.   
 
-##专题
+## 专题
 ###what is maker
 So makers are enthusiasts; they're amateurs; they're people who love doing what they do. They don't always even know why they're doing it.(Dale Dougherty: We are makers,https://www.ted.com/talks/dale_dougherty_we_are_makers/transcript?language=en#t-60000) [进一步的讨论在这里](whatismaker)  
 
-###[工具和资源](工具和资源)
+### [工具和资源](工具和资源)
 
-###node.js  
+### node.js  
 electron制作跨平台桌面应用程序 http://electron.atom.io/      
 
 
